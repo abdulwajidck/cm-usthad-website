@@ -33,7 +33,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdr
 .hamburger{display:none;background:0 0;border:none;font-size:1.5rem;cursor:pointer;color:var(--green);padding:4px 8px}
 
 /* ===== HERO ===== */
-.hero{background:linear-gradient(135deg,var(--green-dark) 0%,var(--green) 60%,#0d3b25 100%);color:var(--white);padding:80px 24px 64px;text-align:center;position:relative;overflow:hidden}
+.hero{background:linear-gradient(135deg,rgba(15,47,29,.92) 0%,rgba(26,93,58,.88) 60%,rgba(13,59,37,.95) 100%),url('../images/pattern-bg.jpg');background-size:cover;background-position:center;color:var(--white);padding:80px 24px 64px;text-align:center;position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.015) 0,rgba(255,255,255,.015) 20px,transparent 20px,transparent 40px);pointer-events:none}
 .hero-inner{max-width:900px;margin:0 auto;position:relative;z-index:1}
 .hero-decoration{font-family:var(--font-arabic);font-size:1.8rem;color:var(--gold);opacity:.5;margin-bottom:12px}
@@ -43,7 +43,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdr
 .hero .dates{font-size:.85rem;color:rgba(255,255,255,.6);letter-spacing:.08em;margin:8px 0 20px}
 
 /* ===== PAGE BANNER (subpage hero) ===== */
-.page-banner{background:linear-gradient(135deg,var(--green-dark) 0%,var(--green) 70%);color:var(--white);padding:56px 24px 48px;text-align:center}
+.page-banner{background:linear-gradient(135deg,rgba(15,47,29,.92) 0%,rgba(26,93,58,.88) 70%),url('../images/pattern-bg.jpg');background-size:cover;background-position:center;color:var(--white);padding:56px 24px 48px;text-align:center}
 .page-banner h1{font-family:var(--font-serif);font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:700;margin-bottom:4px}
 .page-banner .chap-num{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);font-weight:600}
 .page-banner .sub{font-size:.9rem;color:rgba(255,255,255,.65);font-style:italic;margin-top:6px}
